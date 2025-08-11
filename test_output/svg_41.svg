@@ -1,0 +1,12 @@
+<svg width='1000' height='1000' viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'>
+<rect width="100%" height="100%" fill="#1a1a1a"/>
+<path d="M 217,500 C 232,367 247, 367 263,500 C 271,758 279, 758 288,500 C 297,265 306, 265 316,500 C 322,688 329, 688 336,500 C 346,348 356, 348 367,500 C 382,849 397, 849 413,500 C 437,112 462, 112 487,500 C 520,692 553, 692 586,500 C 616,71 647, 71 678,500 C 703,925 728, 925 753,500 C 763,75 773, 75 783,500 " stroke-width="53" fill="none" stroke="url(#gradient)" stroke-linecap="round"/>
+<linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0.00%" stop-color="rgb(30, 144, 255)"/>
+<stop offset="25.00%" stop-color="rgb(0, 206, 209)"/>
+<stop offset="50.00%" stop-color="rgb(32, 178, 170)"/>
+<stop offset="75.00%" stop-color="rgb(72, 209, 204)"/>
+<stop offset="100.0%" stop-color="rgb(0, 255, 255)"/>
+</linearGradient>
+
+</svg>

@@ -1,0 +1,14 @@
+<svg width='1000' height='1000' viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'>
+<rect width="100%" height="100%" fill="#1a1a1a"/>
+<path d="M 156,500 C 166,242 176, 242 186,500 C 195,652 204, 652 214,500 C 232,48 251, 48 270,500 C 294,701 318, 701 342,500 C 370,310 398, 310 427,500 C 459,849 491, 849 523,500 C 531,-96 539, -96 548,500 C 573,988 598, 988 624,500 C 653,93 683, 93 713,500 C 738,758 763, 758 788,500 C 806,346 824, 346 843,500 " stroke-width="52" fill="none" stroke="url(#gradient)" stroke-linecap="round"/>
+<linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0.00%" stop-color="rgb(255, 0, 0)"/>
+<stop offset="16.67%" stop-color="rgb(255, 142, 0)"/>
+<stop offset="33.33%" stop-color="rgb(255, 239, 0)"/>
+<stop offset="50.00%" stop-color="rgb(0, 241, 29)"/>
+<stop offset="66.67%" stop-color="rgb(0, 255, 255)"/>
+<stop offset="83.33%" stop-color="rgb(0, 64, 255)"/>
+<stop offset="100.0%" stop-color="rgb(128, 0, 255)"/>
+</linearGradient>
+
+</svg>
